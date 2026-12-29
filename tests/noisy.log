@@ -1,0 +1,54 @@
+test_ok_01 ... PASSED
+test_ok_02 ... PASSED
+test_ok_03 ... PASSED
+test_ok_04 ... PASSED
+test_ok_05 ... PASSED
+test_ok_06 ... PASSED
+test_ok_07 ... PASSED
+test_ok_08 ... PASSED
+test_ok_09 ... PASSED
+test_ok_10 ... PASSED
+test_ok_11 ... PASSED
+test_ok_12 ... PASSED
+test_ok_13 ... PASSED
+test_ok_14 ... PASSED
+test_ok_15 ... PASSED
+test_ok_16 ... PASSED
+test_ok_17 ... PASSED
+test_ok_18 ... PASSED
+test_ok_19 ... PASSED
+test_ok_20 ... PASSED
+test_ok_21 ... PASSED
+test_ok_22 ... PASSED
+test_ok_23 ... PASSED
+test_ok_24 ... PASSED
+test_ok_25 ... PASSED
+test_ok_26 ... PASSED
+test_ok_27 ... PASSED
+test_ok_28 ... PASSED
+test_ok_29 ... PASSED
+test_ok_30 ... PASSED
+test_ok_31 ... PASSED
+test_ok_32 ... PASSED
+test_ok_33 ... PASSED
+test_ok_34 ... PASSED
+test_ok_35 ... PASSED
+Traceback (most recent call last):
+  File "app/billing.py", line 42, in settle
+AssertionError: expected status=expired, got pending
+test_more_01 ... PASSED
+test_more_02 ... PASSED
+test_more_03 ... PASSED
+test_more_04 ... PASSED
+test_more_05 ... PASSED
+test_more_06 ... PASSED
+test_more_07 ... PASSED
+test_more_08 ... PASSED
+test_more_09 ... PASSED
+test_more_10 ... PASSED
+test_more_11 ... PASSED
+test_more_12 ... PASSED
+test_more_13 ... PASSED
+test_more_14 ... PASSED
+test_more_15 ... PASSED
+Summary: 50 passed, 1 failed
