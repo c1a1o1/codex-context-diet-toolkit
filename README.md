@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Validator](https://img.shields.io/badge/self--test-python%20scripts%2Fvalidate.py-blue)](#verify)
+[![Directory](https://img.shields.io/badge/Directory-freecodexskills.top-0f766e)](https://www.freecodexskills.top)
 
 Keep OpenAI Codex CLI sessions sharp and token-efficient: a terse `AGENTS.md` baseline, a CI/test log compressor (`scripts/log_trimmer.py`), an `AGENTS.md` bloat auditor (`scripts/agents_md_auditor.py`), and two focused `.agents/skills/` playbooks.
 
@@ -29,3 +30,11 @@ python3 scripts/log_trimmer.py tests/noisy.log
 # Audit any AGENTS.md file:
 python3 scripts/agents_md_auditor.py AGENTS.md --max-lines 80 --max-tokens 900
 ```
+
+## Live Setup Guide, Interactive Tools & More
+
+- **Setup Guide & Overview**: [Free Codex Skills — codex-context-diet-toolkit](https://www.freecodexskills.top/tool/codex-context-diet-toolkit)
+- **Browse Category**: [AGENTS.md & Rules on Free Codex Skills](https://www.freecodexskills.top/category/agents-md-rules)
+- **Free Interactive Tools**: [Token Calculator, Config Generator & Quota Reset Estimator](https://www.freecodexskills.top/tools)
+- **Guides & Playbooks**: [Practical setup guides on Free Codex Skills](https://www.freecodexskills.top/guides)
+- **Submit or Request Custom Work**: [Submit a skill](https://www.freecodexskills.top/submit) · [Custom engineering & integrations](https://www.freecodexskills.top/custom-dev)
