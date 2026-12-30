@@ -31,6 +31,8 @@ python3 scripts/log_trimmer.py tests/noisy.log
 python3 scripts/agents_md_auditor.py AGENTS.md --max-lines 80 --max-tokens 900
 ```
 
+> **More in this category:** Browse **111+ free AGENTS.md & Rules skills** (866+ total in the directory) on [Free Codex Skills](https://www.freecodexskills.top/category/agents-md-rules).
+
 ## Live Setup Guide, Interactive Tools & More
 
 - **Setup Guide & Overview**: [Free Codex Skills — codex-context-diet-toolkit](https://www.freecodexskills.top/tool/codex-context-diet-toolkit)
